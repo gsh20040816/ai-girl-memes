@@ -28,6 +28,8 @@
 | 09 | 惊魂一秒：`rm -f /nvme 2` 写检讨 + 队友打爆 `/dev/shm` 求杀自己 | [在线阅读 No.09](https://memes.shgao.dev/09/) | [09-rm-nvme-and-shm-full.md](prompts/09-rm-nvme-and-shm-full.md) |
 | 10 | 跨会话狼人杀：谁在 `spr0` 上狂杀 `ctest`？ | [在线阅读 No.10](https://memes.shgao.dev/10/) | [10-spr0-pkill-werewolf.md](prompts/10-spr0-pkill-werewolf.md) |
 | 11 | 找大肥鱼写提示词说服 Gemini 改内核 → “别耗了，我来干，让她写文档” | [在线阅读 No.11](https://memes.shgao.dev/11/) | [11-deepseek-patch-kernel-vs-gemini-docs.md](prompts/11-deepseek-patch-kernel-vs-gemini-docs.md) |
+| 12 | 大肥鱼的 23 路小鲸鱼影分身围殴烽火固件 | [在线阅读 No.12](https://memes.shgao.dev/12/) | [12-deepseek-23-clones-firmware-re.md](prompts/12-deepseek-23-clones-firmware-re.md) |
+| 13 | 双 Gemini 隔 5 秒精准撞车 → 没 `sync` 撞上硬重启，4 文件全变 0 字节 | [在线阅读 No.13](https://memes.shgao.dev/13/) | [13-dual-gemini-5s-crash-0byte.md](prompts/13-dual-gemini-5s-crash-0byte.md) |
 
 ## 本地构建与发布
 
