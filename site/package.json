@@ -1,0 +1,15 @@
+{
+  "name": "ai-girl-memes-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "node serve.mjs",
+    "upload-r2": "node upload-r2.mjs",
+    "deploy": "node build.mjs && npx wrangler deploy"
+  },
+  "dependencies": {
+    "sharp": "^0.34.2"
+  }
+}

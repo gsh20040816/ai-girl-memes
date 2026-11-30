@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Secrets & local Cloudflare credentials
+.env
+.env.*
+
+# Third-party reference art (local only, never redistributed)
+refs/
+
+# Raw PNG originals (hosted on Cloudflare R2)
+output/
+
+# Site dependencies & build output
+site/node_modules/
+site/dist/
+site/dist-cf/
+site/.wrangler/
+
+# Cloudflare CLI local cache
+.cloudflare/

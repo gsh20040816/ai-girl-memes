@@ -1,0 +1,24 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ai-girl-memes",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-11-30",
+  "assets": {
+    "directory": "./dist-cf",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/img/*"]
+  },
+  "r2_buckets": [
+    {
+      "binding": "MEDIA",
+      "bucket_name": "ai-girl-memes-media"
+    }
+  ],
+  "routes": [
+    {
+      "pattern": "memes.shgao.dev",
+      "custom_domain": true
+    }
+  ]
+}

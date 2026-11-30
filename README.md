@@ -1,0 +1,40 @@
+# AI 娘翻车漫画集（ai-girl-memes）
+
+线上站点：**[https://memes.shgao.dev](https://memes.shgao.dev)**
+
+取材自真实本地开发会话的二次元吐槽漫画归档、提炼台词、生图提示词与静态画廊源码，并内置工作区 skill `.agents/skills/ai-girl-meme/SKILL.md`。
+
+> 角色参考设计与署名、非商业协议声明见 **[NOTICE.md](NOTICE.md)**。本仓库不含第三方原始立绘（`refs/`）与大体积原图 PNG（`output/`），成图与 WebP 预览图统一托管在 Cloudflare R2 并通过 Cloudflare Workers 提供访问。
+
+## 目录结构
+
+- `prompts/`：每话的会话背景、提炼原话与最终生图提示词（网站构建的数据源）
+- `site/`：静态画廊生成器与 Cloudflare Workers Static Assets + R2 代理配置
+- `.agents/skills/ai-girl-meme/SKILL.md`：一键提炼会话并调用 Codex 生成 AI 娘吐槽漫画的工作区 skill
+- `NOTICE.md`：角色来源、画师署名与开放协议声明
+
+## 作品索引
+
+| 编号 | 主题 | 线上阅读 | 提示词与素材 |
+|---|---|---|---|
+| 01 | Gemini 夸夸群 vs GPT-6 Astra 冷酷审稿官（兼被迫画师） | [在线阅读 No.01](https://memes.shgao.dev/01/) | [01-swarm-praise-vs-codex-reviewer.md](prompts/01-swarm-praise-vs-codex-reviewer.md) |
+| 02 | GPT-6.2 Astra 网络安全误报 Block → 被迫换回老 6 | [在线阅读 No.02](https://memes.shgao.dev/02/) | [02-astra-62-cyber-block.md](prompts/02-astra-62-cyber-block.md) |
+| 03 | 直接读机器码重写闭源工具 → 第 161 轮凌晨 5 点 | [在线阅读 No.03](https://memes.shgao.dev/03/) | [03-reverse-161-rounds.md](prompts/03-reverse-161-rounds.md) |
+| 04 | Swarm 夸完一句必附赠一张 Codex 排号单 | [在线阅读 No.04](https://memes.shgao.dev/04/) | [04-swarm-praise-and-queue.md](prompts/04-swarm-praise-and-queue.md) |
+| 05 | 远程刷死自家 AP + 乖乖喂看门狗 + 我不在家 | [在线阅读 No.05](https://memes.shgao.dev/05/) | [05-ap-bricked-watchdog.md](prompts/05-ap-bricked-watchdog.md) |
+| 06 | Gemini 大战 Antigravity（Auto 模式沙盒全红重跑地狱） | [在线阅读 No.06](https://memes.shgao.dev/06/) | [06-gemini-vs-antigravity-auto-sandbox.md](prompts/06-gemini-vs-antigravity-auto-sandbox.md) |
+| 07 | “讲人话”过头翻车现场 | [在线阅读 No.07](https://memes.shgao.dev/07/) | [07-plain-language-overkill.md](prompts/07-plain-language-overkill.md) |
+| 08 | Claude 娘专门开项目给 GPT 娘治“防御性强迫症” | [在线阅读 No.08](https://memes.shgao.dev/08/) | [08-claude-curing-gpt-defensive.md](prompts/08-claude-curing-gpt-defensive.md) |
+| 09 | 惊魂一秒：`rm -f /nvme 2` 写检讨 + 队友打爆 `/dev/shm` 求杀自己 | [在线阅读 No.09](https://memes.shgao.dev/09/) | [09-rm-nvme-and-shm-full.md](prompts/09-rm-nvme-and-shm-full.md) |
+| 10 | 跨会话狼人杀：谁在 `spr0` 上狂杀 `ctest`？ | [在线阅读 No.10](https://memes.shgao.dev/10/) | [10-spr0-pkill-werewolf.md](prompts/10-spr0-pkill-werewolf.md) |
+
+## 本地构建与发布
+
+```bash
+cd site
+npm install
+npm run build       # 生成本地预览 dist/ 与 Cloudflare 静态产物 dist-cf/
+npm run preview     # 本地预览 http://127.0.0.1:4321
+npm run upload-r2   # 将 WebP 预览图、OG 图与原图 PNG 同步至 Cloudflare R2
+npm run deploy      # 部署至 Cloudflare Workers (memes.shgao.dev)
+```
