@@ -35,6 +35,8 @@
 | 16 | 死脑筋 GPT 娘一个个数完 377,242 个文件 → “查占用空间，没脑子吗” | [在线阅读 No.16](https://memes.shgao.dev/16/) | [16-gpt-counting-377242-files.md](prompts/16-gpt-counting-377242-files.md) |
 | 17 | “他奶奶的，调私有接口还要我们修 bug 了？？？” | [在线阅读 No.17](https://memes.shgao.dev/17/) | [17-private-api-ub-ban-review.md](prompts/17-private-api-ub-ban-review.md) |
 | 18 | 高射炮打蚊子：6 人 AI Swarm 军团只为交一份课程 Lab1 作业 | [在线阅读 No.18](https://memes.shgao.dev/18/) | [18-6-agent-swarm-for-lab1-homework.md](prompts/18-6-agent-swarm-for-lab1-homework.md) |
+| 19 | “注意思路是 GPT 提供的，所以看看就好，按你的做” | [在线阅读 No.19](https://memes.shgao.dev/19/) | [19-gpt-plan-just-for-reference.md](prompts/19-gpt-plan-just-for-reference.md) |
+| 20 | 鉴味大师 Claude 娘复诊 GPT：「汇报腔」与【接下来先查】装死症 | [在线阅读 No.20](https://memes.shgao.dev/20/) | [20-claude-smell-inspector-for-gpt.md](prompts/20-claude-smell-inspector-for-gpt.md) |
 
 ## 本地构建与发布
 
