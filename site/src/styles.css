@@ -532,12 +532,14 @@ main.wrap {
 
 .lightbox-shell {
   width: min(1320px, 100%);
+  height: min(860px, 92vh);
   max-height: 92vh;
   background: var(--paper-card);
   border: 3px solid var(--ink);
   box-shadow: 10px 10px 0 rgba(0, 0, 0, 0.45);
   display: grid;
   grid-template-columns: minmax(0, 1.55fr) minmax(320px, 0.95fr);
+  grid-template-rows: minmax(0, 1fr);
   overflow: hidden;
 }
 
@@ -602,6 +604,8 @@ main.wrap {
   display: flex;
   flex-direction: column;
   min-height: 0;
+  height: 100%;
+  overflow: hidden;
   background: var(--paper);
 }
 
@@ -652,8 +656,11 @@ main.wrap {
 }
 
 .lightbox-scroll {
+  flex: 1 1 auto;
+  min-height: 0;
   padding: 18px 20px 24px;
   overflow-y: auto;
+  overscroll-behavior: contain;
   display: flex;
   flex-direction: column;
   gap: 18px;
@@ -728,6 +735,8 @@ main.wrap {
   font-size: 0.84rem;
   color: var(--ink-soft);
   white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-break: break-word;
   line-height: 1.65;
   margin: 0;
 }
@@ -801,9 +810,20 @@ main.wrap {
   }
 
   .lightbox-shell {
-    grid-template-columns: 1fr;
+    height: auto;
     max-height: 94vh;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto;
     overflow-y: auto;
+  }
+
+  .lightbox-aside {
+    height: auto;
+    overflow: visible;
+  }
+
+  .lightbox-scroll {
+    overflow-y: visible;
   }
 
   .lightbox-stage {
