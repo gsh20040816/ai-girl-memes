@@ -30,6 +30,7 @@
 | 11 | 找大肥鱼写提示词说服 Gemini 改内核 → “别耗了，我来干，让她写文档” | [在线阅读 No.11](https://memes.shgao.dev/11/) | [11-deepseek-patch-kernel-vs-gemini-docs.md](prompts/11-deepseek-patch-kernel-vs-gemini-docs.md) |
 | 12 | 大肥鱼的 23 路小鲸鱼影分身围殴烽火固件 | [在线阅读 No.12](https://memes.shgao.dev/12/) | [12-deepseek-23-clones-firmware-re.md](prompts/12-deepseek-23-clones-firmware-re.md) |
 | 13 | 双 Gemini 隔 5 秒精准撞车 → 没 `sync` 撞上硬重启，4 文件全变 0 字节 | [在线阅读 No.13](https://memes.shgao.dev/13/) | [13-dual-gemini-5s-crash-0byte.md](prompts/13-dual-gemini-5s-crash-0byte.md) |
+| 14 | “？你自己就是 GPT，你还让 Codex 做？” | [在线阅读 No.14](https://memes.shgao.dev/14/) | [14-gpt-in-claude-code-delegating-codex.md](prompts/14-gpt-in-claude-code-delegating-codex.md) |
 
 ## 本地构建与发布
 
