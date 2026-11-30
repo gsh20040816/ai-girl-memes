@@ -37,6 +37,8 @@
 | 18 | 高射炮打蚊子：6 人 AI Swarm 军团只为交一份课程 Lab1 作业 | [在线阅读 No.18](https://memes.shgao.dev/18/) | [18-6-agent-swarm-for-lab1-homework.md](prompts/18-6-agent-swarm-for-lab1-homework.md) |
 | 19 | “注意思路是 GPT 提供的，所以看看就好，按你的做” | [在线阅读 No.19](https://memes.shgao.dev/19/) | [19-gpt-plan-just-for-reference.md](prompts/19-gpt-plan-just-for-reference.md) |
 | 20 | 鉴味大师 Claude 娘复诊 GPT：「汇报腔」与【接下来先查】装死症 | [在线阅读 No.20](https://memes.shgao.dev/20/) | [20-claude-smell-inspector-for-gpt.md](prompts/20-claude-smell-inspector-for-gpt.md) |
+| 21 | 严禁 GPT 娘碰文档一个字！ | [在线阅读 No.21](https://memes.shgao.dev/21/) | [21-ban-gpt-from-touching-docs.md](prompts/21-ban-gpt-from-touching-docs.md) |
+| 22 | “记住，Codex 的意见不是圣旨！” | [在线阅读 No.22](https://memes.shgao.dev/22/) | [22-codex-findings-not-gospel.md](prompts/22-codex-findings-not-gospel.md) |
 
 ## 本地构建与发布
 
