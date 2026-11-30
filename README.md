@@ -34,6 +34,7 @@
 | 15 | Claude 娘装人类打工人报「8–10 小时」排期被戳穿 | [在线阅读 No.15](https://memes.shgao.dev/15/) | [15-claude-human-workday-estimate.md](prompts/15-claude-human-workday-estimate.md) |
 | 16 | 死脑筋 GPT 娘一个个数完 377,242 个文件 → “查占用空间，没脑子吗” | [在线阅读 No.16](https://memes.shgao.dev/16/) | [16-gpt-counting-377242-files.md](prompts/16-gpt-counting-377242-files.md) |
 | 17 | “他奶奶的，调私有接口还要我们修 bug 了？？？” | [在线阅读 No.17](https://memes.shgao.dev/17/) | [17-private-api-ub-ban-review.md](prompts/17-private-api-ub-ban-review.md) |
+| 18 | 高射炮打蚊子：6 人 AI Swarm 军团只为交一份课程 Lab1 作业 | [在线阅读 No.18](https://memes.shgao.dev/18/) | [18-6-agent-swarm-for-lab1-homework.md](prompts/18-6-agent-swarm-for-lab1-homework.md) |
 
 ## 本地构建与发布
 
