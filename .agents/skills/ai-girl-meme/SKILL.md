@@ -56,4 +56,7 @@ codex exec --model gpt-6-astra -c model_reasoning_effort=medium -c service_tier=
    - 角色外观（发色、异色瞳、猫耳/龙角/星环、服装）是否与参考图一致；
    - 是否出现多余水印、英文标签或指令词。
 2. 若有文字错误或角色漂移，针对单点问题微调提示词重新出图。
-3. 将原始素材、台词与最终提示词写入 `prompts/<name>.md`，更新 `README.md` 索引，并向用户展示成图。
+3. 将原始素材、台词与最终提示词写入 `prompts/<name>.md`（注意脱敏：不含本地路径、会话 UUID、内部主机名或凭据），更新 `README.md` 索引，并向用户展示成图。
+4. 自动同步线上画廊（若本地存在 `.env.cloudflare`）：
+   - 在 `site/` 下执行 `npm run build && npm run upload-r2`（增量同步新生成的 WebP 预览图、OG 图与原图 PNG 到 Cloudflare R2）。
+   - 将新增的 `prompts/<name>.md` 与 `README.md` 提交并推送到 GitHub `main`，触发 GitHub Actions 自动部署到 `https://memes.shgao.dev/`。
