@@ -31,6 +31,9 @@
 | 12 | 大肥鱼的 23 路小鲸鱼影分身围殴烽火固件 | [在线阅读 No.12](https://memes.shgao.dev/12/) | [12-deepseek-23-clones-firmware-re.md](prompts/12-deepseek-23-clones-firmware-re.md) |
 | 13 | 双 Gemini 隔 5 秒精准撞车 → 没 `sync` 撞上硬重启，4 文件全变 0 字节 | [在线阅读 No.13](https://memes.shgao.dev/13/) | [13-dual-gemini-5s-crash-0byte.md](prompts/13-dual-gemini-5s-crash-0byte.md) |
 | 14 | “？你自己就是 GPT，你还让 Codex 做？” | [在线阅读 No.14](https://memes.shgao.dev/14/) | [14-gpt-in-claude-code-delegating-codex.md](prompts/14-gpt-in-claude-code-delegating-codex.md) |
+| 15 | Claude 娘装人类打工人报「8–10 小时」排期被戳穿 | [在线阅读 No.15](https://memes.shgao.dev/15/) | [15-claude-human-workday-estimate.md](prompts/15-claude-human-workday-estimate.md) |
+| 16 | 死脑筋 GPT 娘一个个数完 377,242 个文件 → “查占用空间，没脑子吗” | [在线阅读 No.16](https://memes.shgao.dev/16/) | [16-gpt-counting-377242-files.md](prompts/16-gpt-counting-377242-files.md) |
+| 17 | “他奶奶的，调私有接口还要我们修 bug 了？？？” | [在线阅读 No.17](https://memes.shgao.dev/17/) | [17-private-api-ub-ban-review.md](prompts/17-private-api-ub-ban-review.md) |
 
 ## 本地构建与发布
 
