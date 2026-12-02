@@ -39,6 +39,7 @@
 | 20 | 鉴味大师 Claude 娘复诊 GPT：「汇报腔」与【接下来先查】装死症 | [在线阅读 No.20](https://memes.shgao.dev/20/) | [20-claude-smell-inspector-for-gpt.md](prompts/20-claude-smell-inspector-for-gpt.md) |
 | 21 | 严禁 GPT 娘碰文档一个字！ | [在线阅读 No.21](https://memes.shgao.dev/21/) | [21-ban-gpt-from-touching-docs.md](prompts/21-ban-gpt-from-touching-docs.md) |
 | 22 | “记住，Codex 的意见不是圣旨！” | [在线阅读 No.22](https://memes.shgao.dev/22/) | [22-codex-findings-not-gospel.md](prompts/22-codex-findings-not-gospel.md) |
+| 23 | “你监测设了个蛋”——嘴上设好定时器，人已喝茶摸鱼 | [在线阅读 No.23](https://memes.shgao.dev/23/) | [23-gemini-schedule-fake-timer.md](prompts/23-gemini-schedule-fake-timer.md) |
 
 ## 本地构建与发布
 
